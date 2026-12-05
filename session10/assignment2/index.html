@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ملتقى الويب</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">ملتقى الويب</a>
+      <span class="tagline">نتعلّم، نتواصل، ونطبّق</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">يوم يجمع محتوى تطوير الويب</p>
+        <h1>خطوتك القادمة تبدأ هنا</h1>
+        <p class="lead">جلسات قصيرة، تجارب عملية، وأفكار تستحق المشاركة.</p>
+      </div>
+    </section>
+
+    <!-- جدول الجلسات: صندوق ارتفاعه 300px وعنوانه sticky -->
+    <section class="container schedule" aria-labelledby="schedule-title">
+      <div class="schedule-box" tabindex="0" role="region" aria-labelledby="schedule-title">
+        <h2 id="schedule-title" class="schedule-title">برنامج اليوم</h2>
+        <ol class="sessions">
+          <li class="session">
+            <time class="time" datetime="09:00">09:00</time>
+            <h3 class="s-title">الافتتاح والتعارف</h3>
+            <p class="s-desc">نبدأ اليوم بتحديد أهدافنا والتعرّف على برنامج الفعالية.</p>
+          </li>
+          <li class="session">
+            <time class="time" datetime="09:30">09:30</time>
+            <h3 class="s-title">من الفكرة إلى صفحة</h3>
+            <p class="s-desc">كيف نحوّل فكرة بسيطة إلى محتوى واضح ومنظم؟</p>
+          </li>
+          <li class="session">
+            <time class="time" datetime="10:15">10:15</time>
+            <h3 class="s-title">استراحة وتواصل</h3>
+            <p class="s-desc">وقت قصير للاستراحة وتبادل الأفكار مع المشاركين.</p>
+          </li>
+          <li class="session">
+            <time class="time" datetime="10:45">10:45</time>
+            <h3 class="s-title">تصميم يسهّل القراءة</h3>
+            <p class="s-desc">راجع الألوان والخطوط والمسافات في واجهات المواقع.</p>
+          </li>
+          <li class="session">
+            <time class="time" datetime="11:30">11:30</time>
+            <h3 class="s-title">تطبيق عملي</h3>
+            <p class="s-desc">نبني معًا قسمًا صغيرًا ونختبره على أحجام شاشات مختلفة.</p>
+          </li>
+          <li class="session">
+            <time class="time" datetime="12:15">12:15</time>
+            <h3 class="s-title">مراجعة وتحسين</h3>
+            <p class="s-desc">نقرأ الأعمال معًا ونحوّل الملاحظات إلى خطوات واضحة.</p>
+          </li>
+          <li class="session">
+            <time class="time" datetime="13:00">13:00</time>
+            <h3 class="s-title">أسئلة وأجوبة</h3>
+            <p class="s-desc">مساحة مفتوحة لأسئلتكم ومشاركة ما تعلّمتموه خلال اليوم.</p>
+          </li>
+          <li class="session">
+            <time class="time" datetime="13:45">13:45</time>
+            <h3 class="s-title">ختام اليوم</h3>
+            <p class="s-desc">نلخّص أهم الأفكار ونحدد خطواتنا القادمة.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- الشركاء: صف عرضه 1218px مع تمرير أفقي داخل القسم فقط -->
+    <section class="container partners" aria-labelledby="partners-title">
+      <h2 id="partners-title" class="section-title">شركاء اليوم</h2>
+      <div class="partners-scroll" tabindex="0" role="region" aria-labelledby="partners-title">
+        <ul class="partners-row">
+          <li>كودرز</li>
+          <li>مساحة</li>
+          <li>فكرة</li>
+          <li>تعلّم</li>
+          <li>تواصل</li>
+          <li>انطلق</li>
+          <li>خطوة</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="container panel before">
+      <h2 class="panel-title">قبل حضورك</h2>
+      <p>جهّز دفتر ملاحظاتك، واكتب سؤالًا تحب مناقشته خلال اليوم.</p>
+      <p>تصفّح جميع الجلسات، واطّلع على الشركاء المشاركين في الفعالية.</p>
+    </section>
+
+    <section class="container panel help" id="help">
+      <h2 class="panel-title">كيف نساعدك؟</h2>
+      <p>فريق التنظيم موجود للإجابة عن أسئلتك حول برنامج اليوم.</p>
+      <p>يمكنك استخدام رابط المساعدة للوصول إلى هذا القسم في أي وقت.</p>
+      <p>نرحّب بملاحظاتك واقتراحاتك لتحسين التجربة.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">ملتقى الويب | يوم للتعلّم والمشاركة</div>
+  </footer>
+
+  <!-- رابط ثابت (fixed) بالنسبة لنافذة المتصفح -->
+  <a class="help-link" href="#help">مساعدة</a>
+</body>
+</html>
