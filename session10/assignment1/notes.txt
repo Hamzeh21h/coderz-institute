@@ -1,0 +1,28 @@
+Session 10 - Assignment 1: لوحة عروض متجر (Store offers page)
+
+الملفات: index.html + styles.css (خارجي) + لقطات الشاشة.
+
+الطريقة:
+- التخطيط: CSS Grid بثلاثة أعمدة (repeat(3, minmax(0,1fr))) وفجوة 24px.
+  عند 800px أو أقل يصبح عمودًا واحدًا (media query).
+- الحاوية: width 92% و max-width 1080px. زوايا البطاقات 14px.
+- الشارة: position:absolute داخل بطاقة position:relative، باستخدام
+  inset-block-start:14px و inset-inline-end:14px (خصائص منطقية)، فتنتقل
+  تلقائيًا بين اليسار واليمين عند تبديل dir. البطاقة لها padding-top:56px
+  لمنع تغطية العنوان.
+- البطاقة الوسطى: position:relative; top:-14px، فتبقى مساحتها الأصلية محجوزة.
+- الوصف: height:116px مع overflow-y:auto (تمرير داخلي) + tabindex="0"
+  ليمكن التمرير بلوحة المفاتيح، و overflow-wrap:anywhere.
+
+الاختبار (تم بـ Playwright):
+- 1200px: ثلاثة أعمدة، البطاقة الوسطى أعلى بـ 14px، لا يوجد تمرير أفقي.
+- 390px و 320px: البطاقات تحت بعضها، لا يوجد تمرير أفقي.
+- dir=ltr: الشارة انتقلت من اليسار (15px من اليسار) إلى اليمين (15px من اليمين)،
+  ثم أُعيد rtl بشكل سليم.
+- إطالة عنوان ووصف عند 320px: النص يلتف داخل البطاقة ولا يخرج منها،
+  والوصف الكامل مقروء بالتمرير الداخلي.
+
+اللقطات:
+- screenshot-desktop.png (1200px)
+- screenshot-mobile.png (390px)
+- screenshot-extra-ltr-scroll.png (dir=ltr مع وصف تم تمريره)
