@@ -1,0 +1,242 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  direction: rtl;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  background-color: #F4F6F8;
+  color: #193344;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* الحاوية الرئيسية */
+.container {
+  width: 92%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* الشريط العلوي */
+.site-header {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E3E9EE;
+  padding: 16px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand-title {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #193344;
+}
+
+.brand-subtitle {
+  display: block;
+  font-size: 14px;
+  color: #526775;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.main-nav a {
+  color: #526775;
+  font-weight: bold;
+}
+
+/* قسم المقدمة */
+.page-main {
+  padding: 28px 0 40px;
+}
+
+.hero {
+  background-color: #E5F3F0;
+  border: 1px solid #C4E2DD;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 30px;
+}
+
+.hero-kicker {
+  color: #125E60;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.hero h1 {
+  font-size: 28px;
+  color: #193344;
+  margin: 6px 0;
+}
+
+.hero p {
+  color: #405E69;
+}
+
+/* عنوان القسم وعدد الدورات */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.section-header h2 {
+  font-size: 22px;
+  color: #193344;
+}
+
+.courses-count {
+  color: #526775;
+  font-size: 14px;
+}
+
+/* شبكة البطاقات */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: auto;
+  align-items: start;
+  row-gap: 24px;
+  column-gap: 16px;
+}
+
+.course-card {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE4E9;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.code-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px 12px;
+  background-color: #F4F6F8;
+  border: 1px solid #DCE4E9;
+  border-radius: 8px;
+  color: #125E60;
+  font-weight: bold;
+}
+
+.level-badge {
+  background-color: #F0F3F6;
+  color: #405766;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.card-body h3 {
+  font-size: 18px;
+  color: #193344;
+  margin-bottom: 6px;
+}
+
+.card-body p {
+  color: #526775;
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid #E3E9EE;
+  color: #526775;
+  font-size: 14px;
+}
+
+/* الشريط الداكن */
+.practice-banner {
+  grid-column: 1 / -1;
+  background-color: #193D50;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.banner-text h2 {
+  color: #FFFFFF;
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.banner-text p {
+  color: #DCE9EF;
+}
+
+.banner-badge {
+  background-color: #FFFFFF;
+  color: #193D50;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.site-footer {
+  background-color: #FFFFFF;
+  border-top: 1px solid #E3E9EE;
+  padding: 16px 0;
+  color: #526775;
+  font-size: 14px;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+@media (max-width: 900px) {
+  .courses-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+}
