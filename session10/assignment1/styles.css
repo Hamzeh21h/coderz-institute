@@ -1,0 +1,187 @@
+:root {
+  --bg: #F5F3FF;
+  --card: #FFFFFF;
+  --accent: #6D28D9;
+  --text: #241B35;
+  --muted: #6B6475;
+  --border: #DDD6FE;
+  --pale: #EDE9FE;
+  --radius: 14px;
+  --gap: 24px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+  line-height: 1.7;
+}
+
+h1, h2, h3, p { margin: 0; }
+
+.container {
+  width: 92%;
+  max-width: 1080px;
+  margin-inline: auto;
+}
+
+/* ---------- header ---------- */
+.site-header { background: var(--card); }
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-block: 18px;
+}
+.brand {
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+.tagline { color: var(--muted); font-size: 0.8rem; }
+
+/* ---------- hero ---------- */
+.hero { padding-block: 40px 36px; }
+.eyebrow { color: var(--accent); font-weight: 700; font-size: 0.8rem; }
+.hero h1 {
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  line-height: 1.35;
+  margin-block: 8px 6px;
+  overflow-wrap: anywhere;
+}
+.lead { color: var(--muted); font-size: 0.9rem; }
+
+/* ---------- cards layout (grid) ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap);
+  align-items: stretch;
+  padding-block: 14px 0; /* room for the raised card */
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 56px 24px 24px; /* top space keeps the badge off the content */
+}
+
+/* raised 14px, original space is kept */
+.card-featured {
+  position: relative;
+  top: -14px;
+  border-color: var(--accent);
+}
+
+/* badge: near the upper inline end, flips with dir */
+.badge {
+  position: absolute;
+  inset-block-start: 14px;
+  inset-inline-end: 14px;
+  max-width: calc(100% - 28px);
+  background: var(--pale);
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.4;
+  padding: 3px 12px;
+  border-radius: 999px;
+  overflow-wrap: anywhere;
+}
+
+.num {
+  align-self: flex-start;
+  min-width: 52px;
+  text-align: center;
+  background: var(--pale);
+  color: var(--accent);
+  font-weight: 800;
+  font-size: 1.2rem;
+  padding: 6px 12px;
+  border-radius: 10px;
+  margin-block-end: 14px;
+}
+
+.title {
+  font-size: 1.25rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.meta { color: var(--muted); font-size: 0.75rem; margin-block: 4px 12px; }
+
+/* description: fixed 116px + inner scroll */
+.desc {
+  height: 116px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 8px 12px;
+  border: 1px solid var(--pale);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  scrollbar-width: thin;
+}
+.desc p + p { margin-block-start: 6px; }
+.desc:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-block: auto 0;
+  padding-block: 16px 14px;
+  color: var(--accent);
+}
+.price strong { font-size: 1.5rem; font-weight: 800; }
+.price span { font-size: 0.75rem; font-weight: 700; }
+
+.btn {
+  width: 100%;
+  background: var(--accent);
+  color: #FFFFFF;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn:focus-visible { outline: 3px solid var(--border); outline-offset: 2px; }
+
+/* ---------- note + footer ---------- */
+.note {
+  margin-block: 32px 40px;
+  background: var(--pale);
+  border-radius: var(--radius);
+  padding: 18px 24px;
+}
+.note h3 { font-size: 0.95rem; }
+.note p { font-size: 0.85rem; }
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding-block: 20px;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+/* ---------- stacked at 800px and below ---------- */
+@media (max-width: 800px) {
+  .cards { grid-template-columns: 1fr; }
+  .card { padding-inline: 20px; }
+  .hero { padding-block: 28px 24px; }
+}
